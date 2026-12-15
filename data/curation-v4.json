@@ -1,0 +1,31 @@
+{
+  "before": 112404,
+  "after": 112384,
+  "removed_unambiguous_abbreviations": [
+    "acct",
+    "aka",
+    "approx",
+    "attn",
+    "bldg",
+    "capt",
+    "chg",
+    "cpl",
+    "ctr",
+    "doz",
+    "etc",
+    "fwd",
+    "hrs",
+    "ltd",
+    "mgr",
+    "mtg",
+    "natl",
+    "qty",
+    "rpt",
+    "univ",
+    "yrs"
+  ],
+  "added": [
+    "autocomplete"
+  ],
+  "note": "Conservative editorial cleanup only. Does not establish game eligibility or complete dictionary accuracy."
+}

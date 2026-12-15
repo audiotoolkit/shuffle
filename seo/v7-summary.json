@@ -1,0 +1,21 @@
+{
+  "page_types": {
+    "home": 1,
+    "tool": 16,
+    "word-list": 300,
+    "hub": 4,
+    "article": 14,
+    "information": 6,
+    "pagination": 35
+  },
+  "pages": 376,
+  "words": 112344,
+  "removed_dictionary_entries": 37,
+  "definitions": 715,
+  "restored_lists": 16,
+  "redirect_rules": 705,
+  "previous_redirect_rules": 1175,
+  "static_redirect_errors": [],
+  "site_bytes": 15383690,
+  "indexing_enabled": false
+}

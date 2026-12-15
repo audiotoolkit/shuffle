@@ -1,0 +1,10 @@
+{
+  "test_origin": "reserved example domain; not shipped",
+  "canonical": true,
+  "sitemap_urls": 341,
+  "expected": 341,
+  "robots_sitemap": true,
+  "preview_noindex_removed": true,
+  "pagination_noindex": true,
+  "verification_meta": true
+}

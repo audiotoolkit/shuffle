@@ -1,0 +1,8 @@
+{
+  "removed": [
+    "advt",
+    "ftp",
+    "inc"
+  ],
+  "reason": "Abbreviation-only entries in the general lower-case spelling list; not a comprehensive editorial review."
+}

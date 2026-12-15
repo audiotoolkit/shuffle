@@ -1,0 +1,32 @@
+[
+  {
+    "source": "nine.mhb.nz",
+    "rows": 234,
+    "urls": 5
+  },
+  {
+    "source": "wordfinder.yourdictionary.com",
+    "rows": 30000,
+    "urls": 13980
+  },
+  {
+    "source": "nineletterword.tompaton.com",
+    "rows": 1315,
+    "urls": 140
+  },
+  {
+    "source": "www.dictionary.com",
+    "rows": 13933,
+    "urls": 660
+  },
+  {
+    "source": "wordlesolver.pro",
+    "rows": 2115,
+    "urls": 142
+  },
+  {
+    "source": "wordfinderx.com",
+    "rows": 161,
+    "urls": 1
+  }
+]

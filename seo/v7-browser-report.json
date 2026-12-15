@@ -1,0 +1,28 @@
+{
+  "interactive_passed": [
+    "Pruned list equivalent prefilled search",
+    "List spelling locked despite URL",
+    "Six letter finder",
+    "Wordle board share restore and row deletion",
+    "Fixed five-letter query override",
+    "Spaces and blank tiles",
+    "Unscrambler requires real letters",
+    "Fixed word list length",
+    "Nine-letter solver explicit length",
+    "Exact anagram spaced rack",
+    "Wordle repeated letters, unset, stale results and reset",
+    "Words With Friends score",
+    "Word checker",
+    "Score calculator",
+    "Static list pagination and JS full list",
+    "Random generator",
+    "Crossword pattern",
+    "Word pattern finder",
+    "Word maker",
+    "Scrabble finder",
+    "Jumble solver",
+    "General word finder"
+  ],
+  "interactive_failed": [],
+  "note": "22 interactive cases completed; subsequent broad mobile suite timed out. See separate focused accessibility/layout report. Local mocked data fetching, not live deployment."
+}

@@ -1,0 +1,67 @@
+{
+  "static_pages_checked": 376,
+  "static_errors": [],
+  "mobile_layout_checks": [
+    {
+      "path": "/",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "word-finder",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "wordle-solver",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "9-letter-word-solver",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "5-letter-words-without-vowels",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "words-with-repeated-letters",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "9-letter-words-starting-with-s",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "9-letter-words/page/2",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "blog/nine-letter-words-vocabulary",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "path": "site-index",
+      "width": 320,
+      "pass": true
+    }
+  ],
+  "keyboard_checks": [
+    {
+      "check": "first tab skip link",
+      "pass": true
+    },
+    {
+      "check": "skip moves focus to main",
+      "pass": true
+    }
+  ],
+  "limitations": "Static label, ID, landmarks and sample browser layout/focus checks only; not full WCAG audit, screen reader or live testing."
+}
