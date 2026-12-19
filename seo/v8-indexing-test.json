@@ -1,0 +1,10 @@
+{
+  "production_sitemap_urls": 341,
+  "production_canonical": true,
+  "production_noindex_removed": true,
+  "preview_noindex": true,
+  "pagination_noindex": true,
+  "fallback_indexing": true,
+  "glossary_removed": true,
+  "note": "Simulated production URL only; no real deployment. Final package rebuilt without test hostname."
+}

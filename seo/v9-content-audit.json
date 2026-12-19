@@ -1,0 +1,53 @@
+{
+  "total_pages": 376,
+  "editorial_pages_checked": 340,
+  "word_list_pages": 300,
+  "blog_word_counts": {
+    "blog/how-to-unscramble-words": 1256,
+    "blog/how-to-play-nine-letter-word-puzzles": 1308,
+    "blog/wordle-green-yellow-gray-explained": 1294,
+    "blog/best-wordle-starting-words": 1297,
+    "blog/scrabble-letter-values": 1270,
+    "blog/words-with-q-without-u": 1283,
+    "blog/anagram-vs-unscrambler": 1291,
+    "blog/how-to-solve-crossword-patterns": 1274,
+    "blog/word-game-dictionary-rules": 1236,
+    "blog/five-letter-word-patterns": 1274,
+    "blog/how-to-improve-vocabulary-with-word-games": 1302,
+    "blog/how-to-use-word-finder-filters": 1288,
+    "blog/words-with-double-letters-guide": 1288,
+    "blog/nine-letter-words-vocabulary": 1291
+  },
+  "blog_words_total": 17952,
+  "blog_words_min": 1236,
+  "blog_words_max": 1308,
+  "blog_words_average": 1282.3,
+  "average_editorial_words_by_kind": {
+    "home": 327,
+    "tool": 179.9,
+    "word-list": 85.1,
+    "hub": 238.3,
+    "article": 1282.3,
+    "information": 135.7
+  },
+  "duplicate_editorial_bodies": [],
+  "duplicate_heading_sequences": [],
+  "duplicate_editorial_paragraphs": [],
+  "word_list_editorial_structures": {
+    "h2 p dl p": 5,
+    "h2 p dl p p": 13,
+    "h2 p ul p": 16,
+    "h2 p table p": 60,
+    "h2 p table p p": 69,
+    "h2 p table p p nav": 78,
+    "h2 p dl p p nav": 4,
+    "h2 p table p h2 p": 2,
+    "h2 p ul p nav": 42,
+    "h2 p table p nav": 8,
+    "h2 p dl p nav": 2,
+    "h2 p table nav": 1
+  },
+  "old_repetitive_faq_pages": 0,
+  "errors": [],
+  "limitations": "Exact internal comparison of article elements; common navigation, controls, static lists and naturally shared word examples are not counted. No external plagiarism or near-duplicate certification."
+}

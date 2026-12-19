@@ -1,0 +1,7 @@
+{
+  "production_sitemap_urls": 341,
+  "production_canonical_and_robots_checks": 376,
+  "preview_noindex_verified": true,
+  "indexing_enabled": true,
+  "note": "Test hostname used only in temporary builds. The final bundled site has no fake canonical URL. Netlify production URL or configured HTTPS domain is required for absolute canonical and sitemap generation."
+}

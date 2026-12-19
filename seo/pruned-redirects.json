@@ -414,13 +414,13 @@
   "15-letter-words-containing-ert": "/word-finder/?length=15&contains=ert",
   "15-letter-words-containing-qu": "/word-finder/?length=15&contains=qu",
   "15-letter-words-starting-with-ps": "/word-finder/?length=15&start=ps",
-  "9-letter-words-starting-with-i-ending-with-e-containing-i": "/word-finder/?length=9&start=i&end=e",
-  "8-letter-words-starting-with-o-containing-o": "/word-finder/?length=8&start=o",
-  "5-letter-words-ending-with-ve-containing-e": "/word-finder/?length=5&end=ve",
   "10-letter-words-starting-with-y-containing-y": "/word-finder/?length=10&start=y",
-  "5-letter-words-starting-with-en-containing-e": "/word-finder/?length=5&start=en",
-  "7-letter-words-starting-with-jo-containing-o": "/word-finder/?length=7&start=jo",
-  "7-letter-words-starting-with-cas-containing-s": "/word-finder/?length=7&start=cas",
+  "8-letter-words-starting-with-o-containing-o": "/word-finder/?length=8&start=o",
   "10-letter-words-starting-with-er-containing-r": "/word-finder/?length=10&start=er",
-  "4-letter-words-ending-with-z-containing-z": "/word-finder/?length=4&end=z"
+  "9-letter-words-starting-with-i-ending-with-e-containing-i": "/word-finder/?length=9&start=i&end=e",
+  "4-letter-words-ending-with-z-containing-z": "/word-finder/?length=4&end=z",
+  "7-letter-words-starting-with-cas-containing-s": "/word-finder/?length=7&start=cas",
+  "7-letter-words-starting-with-jo-containing-o": "/word-finder/?length=7&start=jo",
+  "5-letter-words-ending-with-ve-containing-e": "/word-finder/?length=5&end=ve",
+  "5-letter-words-starting-with-en-containing-e": "/word-finder/?length=5&start=en"
 }

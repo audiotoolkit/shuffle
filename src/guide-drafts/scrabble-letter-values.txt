@@ -1,0 +1,75 @@
+Knowing the value of each tile is helpful, but a Scrabble score depends on more than the spelling of the word. A word made of expensive letters can have a modest score if it lands on ordinary squares. A short word can be valuable if it uses a fresh premium square or forms another word at the same time. This guide separates the base letter total, board multipliers and bonuses so that you can check your arithmetic without confusing a candidate word with a complete legal move.
+
+## English Scrabble tile values
+
+| Points per tile | Letters |
+| 0 | Blank |
+| 1 | A E I L N O R S T U |
+| 2 | D G |
+| 3 | B C M P |
+| 4 | F H V W Y |
+| 5 | K |
+| 8 | J X |
+| 10 | Q Z |
+
+These are the standard English values used by the WordNest <a href="/word-score-calculator/">base score calculator</a>. Other language editions and different games may assign different values. Do not carry the same chart into Words With Friends without checking its scoring rules.
+
+To calculate a base total, add the value of every character in the spelling. For example, BRAVE is B (3) + R (1) + A (1) + V (4) + E (1), for 10. FROG is F (4) + R (1) + O (1) + G (2), for 8. These totals assume that every character is represented by its normal printed tile.
+
+## A blank tile changes the total
+
+A blank has no letter points. It can represent a chosen character, but once placed on a Scrabble board it continues to represent that character. If a blank stands for Q in QUIZ, the score before any board effects is 0 + 1 + 1 + 10 = 12. With a normal Q and a blank representing Z, the same total is 12. With both ordinary high-value tiles, QUIZ totals 22.
+
+The spelling alone cannot tell you whether a blank is being used. For an existing blank on the board, keep its zero value when you include it in the calculation of a later word. In the rack finder, entering a question mark allows a candidate to consume one blank if necessary. A simple spelling entered into the score calculator is treated as printed tiles; subtract the appropriate value if you are using a blank.
+
+## How premium squares affect a new word
+
+The standard board has letter premiums and word premiums. A double-letter square multiplies the value of the tile placed on it by two. A triple-letter square multiplies it by three. A double-word or triple-word square multiplies the total value of the affected word after its letter premiums have been calculated. Premiums apply to new tiles on those squares, not repeatedly to tiles already occupying them.
+
+For a hypothetical placement of JUMP, the unmodified total is J (8) + U (1) + M (3) + P (3) = 15. If the newly placed J lands on a double-letter square, the word becomes 16 + 1 + 3 + 3 = 23. If a new P also lands on a double-word square, double that modified total: 46. This is an arithmetic illustration; whether a particular placement is possible depends on the actual board.
+
+If a blank is on a letter premium, multiplying zero still gives zero. A newly placed blank on a word premium can still activate the word multiplier, although the blank itself contributes no letter points.
+
+## Work through three scoring situations
+
+### Situation A: one premium and one existing tile
+
+Suppose you form STONE by adding tiles around an existing T, and the new S happens to be on a triple-letter square. Every ordinary tile in STONE is worth one point. The score is 3 + 1 + 1 + 1 + 1 = 7. The existing T counts toward the word score but does not activate a premium square beneath it again. This is why you include the value of connected board tiles, not just the tiles from your rack.
+
+### Situation B: multiple words formed on one turn
+
+A legal placement can create a main word and one or more perpendicular words. Each newly formed word is scored. Imagine, purely for arithmetic, that a newly placed C connects a main word CAT and a perpendicular word ICE, with no premium squares. CAT has 3 + 1 + 1 = 5, and ICE has 1 + 3 + 1 = 5. The total for those two words is 10. The shared C is counted in each word because both are formed by the move. You still need to verify every word and the placement under the official game rules.
+
+### Situation C: all seven rack tiles
+
+Standard Scrabble awards a 50-point bonus for playing all seven rack tiles in one turn. A seven-letter spelling alone does not automatically qualify: one or more letters might already have been on the board. If a legal move uses seven newly placed tiles and the total before the bonus is 24, the turn earns 74. Add the bonus after the word scores have been worked out. Variants may use different scoring rules.
+
+## Base score practice sheet
+
+Cover the last column and add the letter values yourself before comparing the answers.
+
+| Word | Tile calculation | Base points |
+| BLAZE | 3 + 1 + 1 + 10 + 1 | 16 |
+| CHAIR | 3 + 4 + 1 + 1 + 1 | 10 |
+| JAZZ | 8 + 1 + 10 + 10 | 29 |
+| VEX | 4 + 1 + 8 | 13 |
+| KNIFE | 5 + 1 + 1 + 4 + 1 | 12 |
+| BREAD | 3 + 1 + 1 + 1 + 2 | 8 |
+| QUARTZ | 10 + 1 + 1 + 1 + 1 + 10 | 24 |
+| FIZZ | 4 + 1 + 10 + 10 | 25 |
+
+Try changing JAZZ to a version in which one Z is a blank. Its base score falls from 29 to 19. Now consider VEX with a triple-letter X on a newly occupied square: 4 + 1 + 24 = 29. Compare those numbers with the ordinary values in the table. The board can change which candidate is more rewarding.
+
+## Compare a move rather than just a word
+
+A high base score is a useful starting point, but you may prefer a move that uses fewer tiles and leaves a flexible rack. You may also be able to create several crosswords or avoid opening a valuable square for an opponent. The word search cannot evaluate those board decisions because it does not receive a full board state.
+
+When using the <a href="/scrabble-word-finder/">Scrabble Word Finder</a>, enter the available letters, account for any fixed board character and use Base score sorting to compare possible spellings. Verify the allowed word, board connection and crosswords separately. If you need an unfamiliar word involving a difficult Q tile, browse the <a href="/q-words-without-u/">Q without U list</a> but check the game’s approved word list first.
+
+## Check the order of operations on a hypothetical turn
+
+Suppose a legal new word has a printed base total of 12, including a three-point tile on a fresh triple-letter square. Replace that tile’s contribution of three with nine, which adds six to the base total. The adjusted word total is 18. If a newly placed tile in the same word also activates a double-word square, the total becomes 36. If this turn forms an additional crossword worth seven, add that separately to get 43 before any applicable seven-tile bonus. Do not multiply the entire turn score by the word premium unless every scored word actually uses the relevant premium according to the rules. Working in this order makes the arithmetic easier to review.
+
+## Rules reference
+
+The official <a href="https://instructions.hasbro.com/en-us/instruction/Scrabble-Game">Hasbro Scrabble rules and instructions</a> explain the standard game, premium squares and seven-tile bonus. Use the instructions for your own edition where they differ. WordNest provides general spelling matches and base arithmetic, not an official scorekeeper or a tournament ruling. Separating the candidate spelling from the placement calculation makes it much easier to understand why two plays with similar words can earn very different totals.

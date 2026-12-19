@@ -1,0 +1,64 @@
+The colors in a Wordle-style puzzle are not hints about meaning. They describe how a guessed spelling compares with a hidden spelling. The first time you see a yellow tile, the rule looks simple. Things become less obvious when a guess has two copies of the same character, and only one of those copies is colored. This walkthrough explains what the feedback actually tells you and how to turn several guesses into useful constraints.
+
+## The three colors in plain language
+
+| Color | What it confirms | What you should do with it |
+| Green | The character matches at this exact position | Keep that position fixed when looking for possible answers |
+| Yellow | An unmatched copy exists elsewhere in the answer | Look for another position for that letter |
+| Gray | This copy did not match any remaining answer letter | Check other copies of the same letter before excluding it |
+
+A five-letter guess has five pieces of feedback. Read them as a group. A green tile fixes both the letter and its position. A yellow tile establishes a copy of the letter but also rules out its guessed position. A gray tile normally tells you that a letter is absent, but that statement needs qualification if the guess contains repeated letters.
+
+For example, if a guess has just one T and it is gray, T does not occur in the answer under ordinary feedback rules. If a guess has two Ts and one is green while the other is gray, the answer contains one T, not zero. Treating both situations the same would eliminate correct candidates.
+
+## Follow a complete feedback example
+
+Use STONE as an illustrative hidden answer. Suppose your first guess is STORE. Compare the positions before thinking about yellows. S, T, O and E are in the same places, while R does not occur in STONE. The pattern is green, green, green, gray, green. An answer such as STONE fits; STARE fails because its third letter is not O. Another candidate would need to reproduce all five colors.
+
+Now imagine a different first guess, NOTES, against the same hidden spelling STONE. Compare carefully: NOTES has N, O, T, E, S and STONE has S, T, O, N, E. No character occupies the same position, so all five tiles are yellow. That tells us the answer is an exact rearrangement of the guessed letters, with every letter in a different position. Even a real anagram is eliminated if any character remains in its original guessed position.
+
+The point of these examples is that knowing which letters appear is only part of solving the puzzle. You must know where each letter can and cannot appear. Two guesses containing identical letter counts can reveal different positional information.
+
+## Why repeated letters need a two-pass check
+
+Imagine the hidden word is BELLY. Compare guess LEVEL with BELLY. At position two, E is green. LEVEL is L E V E L, so position three is V, which is gray. There are two Ls in BELLY, at positions three and four. The first and fifth guessed Ls can each match an unused copy, making both yellow. The E at position four is gray because the only E was already used by the green at position two. The resulting colors are yellow, green, gray, gray, yellow.
+
+A reliable feedback algorithm resolves green positions first. It then checks each remaining guessed letter against the unused letters in the answer. Each yellow consumes one copy; an unavailable copy becomes gray. This prevents a letter from being counted more times than it actually occurs.
+
+Consider the answer SHEEP and the guess EERIE. SHEEP has two Es at positions three and four. The guess has three Es at positions one, two and five. The first two can be yellow; the third must be gray. R and I are absent, so their tiles are gray as well. The two yellows do not mean that E can appear only once, and the gray E does not mean that all Es should be excluded.
+
+## Build a small constraint record
+
+When playing without a solver, keep four notes: fixed positions, known present letters, forbidden positions for those letters and absent letters. Add minimum or maximum copy counts when repeated feedback tells you something about quantity.
+
+A useful rule is to count the green and yellow copies of a given character in the same guess. That number is a minimum for the hidden answer. If another copy of that character in the same guess is gray, the number of colored copies also determines the maximum. If none of its copies is gray, the answer may contain more copies than you have tested.
+
+Do not merge those notes by removing all information about a letter after one gray. A confirmed green is still confirmed. If several rows seem to contradict one another, you may have copied a color incorrectly.
+
+## Practice: read the feedback before seeing the explanation
+
+These are invented practice rows. The answer column is revealed to teach the rule, not to suggest a live puzzle solution.
+
+| Guess | Hidden example | Feedback (left to right) |
+| PLANT | PLANE | Green, green, green, green, gray |
+| COAST | TOAST | Gray, green, green, green, green |
+| TRACE | CRATE | Yellow, green, green, yellow, green |
+| LEVEL | BELLY | Yellow, green, gray, gray, yellow |
+| EERIE | SHEEP | Yellow, yellow, gray, gray, gray |
+| SASSY | CLASS | Yellow, yellow, gray, green, gray |
+
+Take the TRACE example. R, A and E are fixed at positions two, three and five. T and C both belong somewhere else. CRATE is compatible because C moves to the first position and T moves to the fourth. If you instead chose a word that left T in position one, the feedback would no longer match.
+
+In the SASSY example, CLASS contains two Ss at positions four and five. The green S in position four uses one copy. The first S can become yellow by using the other copy; the S at position three has nothing left to match. A in position two becomes yellow because A is at position three. This row illustrates why processing greens before yellows matters.
+
+## Why a candidate must reproduce all rows
+
+Imagine a practice answer of PLANE. Your first guess PLANT gives four greens and one gray. A second guess PLACE gives green, green, green, gray, green. The shared information fixes P, L and A at the start and E at the end, and the first row fixes N in the fourth position. A candidate that fits only the second row could have a different fourth letter, so the first row still matters. If you write down just the latest colors, you lose useful information. Conversely, an older row cannot overrule a newer row when both are recorded correctly; the answer must agree with both. This is why the solver checks the complete history rather than replacing earlier clues.
+
+## Enter feedback in WordNest
+
+Open the <a href="/wordle-solver/">Wordle Solver</a> and choose the relevant word length. Enter a full guess, mark every tile, then add further rows. The solver compares each candidate against every recorded feedback pattern. A spelling survives only when all rows agree. A suggestion is not a guaranteed answer, since the site uses a general spelling dataset rather than the official list of daily answers.
+
+If there are no matches, do not immediately clear everything. Review the most recent guess, check that the colors are aligned to the correct letters, and review any repeated character. Try solving again. If the rows are accurate, the puzzle’s answer may not be present in the general dataset. The original game remains the authority on allowed guesses.
+
+For a simple positional search without color rows, the <a href="/5-letter-word-finder/">five-letter finder</a> is also useful. Choose the approach that preserves the most information from the actual puzzle.

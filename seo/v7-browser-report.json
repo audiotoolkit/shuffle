@@ -1,5 +1,6 @@
 {
-  "interactive_passed": [
+  "mode": "Chromium local HTML and actual built JS evaluated with mocked fetch and URL; not live Netlify",
+  "passed": [
     "Pruned list equivalent prefilled search",
     "List spelling locked despite URL",
     "Six letter finder",
@@ -21,8 +22,11 @@
     "Word maker",
     "Scrabble finder",
     "Jumble solver",
-    "General word finder"
+    "General word finder",
+    "320px static mobile page layouts"
   ],
-  "interactive_failed": [],
-  "note": "22 interactive cases completed; subsequent broad mobile suite timed out. See separate focused accessibility/layout report. Local mocked data fetching, not live deployment."
+  "failed": [],
+  "mobile_checked": 96,
+  "mobile_overflow": [],
+  "page_errors": []
 }

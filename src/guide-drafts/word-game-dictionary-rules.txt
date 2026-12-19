@@ -1,0 +1,60 @@
+You type a spelling into a word finder, see a result and try it in a game. The game rejects it. That can feel like an error, especially if you have seen the word in English writing. But the two systems may simply be using different lists. This guide explains the distinction between general spelling data, approved game entries and the rules that determine whether a particular move is legal. Understanding those layers helps you use a search tool without expecting it to settle every game dispute.
+
+## Three different tests, three different answers
+
+| Test | What it asks | What a positive result does not prove |
+| General spelling lookup | Does this spelling occur in the selected dataset? | That it is accepted in every game |
+| Game word check | Does the game accept this spelling under its current rules? | That the proposed board placement is legal |
+| Board move check | Does the placement satisfy all board and scoring rules? | That the same word will be accepted by a different game |
+
+WordNest performs the first kind of test. The <a href="/word-checker/">Word Checker</a> searches the project's English spelling dataset. The rack solvers additionally check letter counts, lengths and patterns. They are not official game checkers and they do not simulate a complete board. Keeping these tests separate is the quickest way to understand why a candidate can appear in one place and fail in another.
+
+## How a general spelling list differs from a game list
+
+A general spelling list helps software identify or generate English spellings. Such a list can contain ordinary vocabulary, technical terms, regional variants, inflected forms and rare entries. It can also omit words that are perfectly legitimate in another source. The list used here is based on US English Hunspell data derived from SCOWL. The <a href="/word-list-sources/">source and license page</a> explains the preparation and its limitations.
+
+A word game usually needs a defined collection of accepted spellings so that players have consistent rules. Depending on the game, the collection can include short entries that are unusual in everyday language, while excluding categories such as proper names or some abbreviations. A publisher may update its list over time. Editions and regional rule sets can differ, so a word accepted in an older version or another app may not be accepted in the game you are playing now.
+
+Neither kind of list necessarily contains every word in English. A positive result is evidence of membership in that particular list. It does not tell you how frequently the spelling is used, whether it is appropriate in a formal essay or whether it is eligible under an unrelated set of game rules.
+
+## Common reasons for disagreement
+
+### Regional spelling
+
+COLOR and COLOUR represent different spelling conventions. Both can occur in English writing. A game may include both or apply its own accepted list. The number of letters is also different, which matters for a fixed-length puzzle. If you are looking for six cells, COLOR cannot fit even if the game accepts it as a word.
+
+### Names and ordinary words
+
+A spelling may be used as a name in one context and as an ordinary word in another. A list that removes capitalized entries may still retain the lowercase spelling when it has ordinary usage. Game rules concerning proper names do not imply that every string ever used as a name must be rejected. Check the exact spelling rather than trying to infer eligibility from capitalization alone.
+
+### Inflections and short forms
+
+A list may contain a singular spelling, a plural or several forms of a verb. It is not safe to assume that adding S, ED or ING always creates an accepted word. Spelling may change, or the resulting form may not be included. Look up the full candidate, not only its shorter base.
+
+### Game-specific updates
+
+A game developer can add or remove accepted spellings. A web article describing a previous update may be useful background but cannot replace the current checker. For example, Zynga describes its own approach to the Words With Friends lexicon on its <a href="https://www.zynga.com/corporate/words-with-friends-dictionary-update/">dictionary update page</a>. Treat the actual game as the final source for its current eligibility decisions.
+
+## Wordle is a different kind of matching problem
+
+A daily guessing game has an additional distinction: a word that can be entered as a guess might not be a possible scheduled answer. A general spelling search cannot establish either status without an appropriate official source. Feedback matching, however, is a mathematical question. A candidate either reproduces the recorded colors or it does not.
+
+The <a href="/wordle-solver/">Wordle Solver</a> uses the recorded feedback and general spelling data to find possible matches. It does not use a proprietary answer schedule. A result can be consistent with the clues while still being an unusual or disallowed guess in the original game. Use the game itself to resolve that question.
+
+This is especially important near the end of a puzzle. If a list gives several technically consistent spellings, do not treat the first result as guaranteed. Read the feedback, consider the original game's rules and choose an allowed candidate.
+
+## A five-minute checklist for a disputed tile word
+
+Imagine you entered a rack and found the five-letter candidate CRATE. Before attempting a move, verify the exact spelling. Confirm that you have C, R, A, T and E available, accounting for any letter already on the board. If a blank substitutes for one letter, its score is zero. Check that the placement connects correctly and that perpendicular words are valid. Finally, verify the candidate with the approved game checker.
+
+If the move is rejected, identify which test failed. Perhaps the game accepts CRATE but rejects a crossing word created by your placement. Perhaps a letter is in the wrong position or a tile is missing. The fact that CRATE appears in a general spelling list does not answer those questions. Conversely, a rejection in one game does not prove that the spelling is invalid English.
+
+For a practice worksheet, keep columns for the candidate, the game or edition, the spelling-list result and the actual reason for acceptance or rejection. This record is more useful than a single yes-or-no column because it preserves the context of the ruling. Do not collect passwords or personal account details; the spelling and game name are sufficient for such an exercise.
+
+## Use reliable references when it matters
+
+For casual puzzles, a broad spelling list is often enough to generate ideas. For tournament play or a disagreement over points, consult the rules and checker specified by the organizers. Hasbro provides <a href="https://instructions.hasbro.com/en-us/instruction/Scrabble-Game">official Scrabble game instructions</a> for its standard game. Tournament organizers may publish additional rules or approved sources, and different editions can have their own requirements.
+
+Read the conditions of any event before the first round. Know which list is being used, how challenges are handled and whether a solver is permitted. Some puzzles or competitions prohibit outside assistance altogether. Respect those restrictions. Use a word finder for practice, study or games in which assistance is allowed.
+
+WordNest aims to make the spelling search transparent. A matching word is a candidate, not an official ruling, and a missing spelling is not proof that the word does not exist. That modest distinction makes it easier to choose the right tool and avoid arguments based on the wrong source.

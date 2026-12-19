@@ -1,0 +1,82 @@
+Nine-letter target puzzles give you a small set of letters and ask you to discover as many words as the rules allow. Often the letters appear in a three-by-three square, with a mandatory center letter. Finding the full nine-letter answer is part of the challenge, but a good player also sees many shorter combinations. Unlike a crossword, you do not usually need to follow a path across touching squares. The grid is a way of displaying your available tiles.
+
+## Read the instructions on your particular puzzle
+
+There is no single universal rulebook for newspaper target puzzles. Some require a minimum of four letters; others specify a different length. A center character may be compulsory. Plurals, proper names, hyphenated forms and inflections might be accepted or rejected depending on the publication. Some puzzles give a target number of words, while others simply ask for one full-length answer.
+
+Before starting, write the required letter and the minimum length at the top of your page. Keep your word tally separate from the printed challenge. A valid spelling from the <a href="/9-letter-word-solver/">nine-letter solver</a> is not automatically valid under every local rule. The tool finds letter matches; you decide what the puzzle permits.
+
+## Set up a sample grid
+
+Here is a practice rack arranged in rows. The E in the central position is required. It is a letter pool, not a sequence that you must read from left to right.
+
+| Row | Left | Middle | Right |
+| Top | A | D | V |
+| Middle | N | E | T |
+| Bottom | U | R | E |
+
+Count the letters. There are two Es and one of each other character. ADVENTURE uses all nine and contains the required E. A solution that needs a second N is impossible because N appears only once. A word containing no E fails the center rule even if it could be built from the outer tiles.
+
+## Build your tally in stages
+
+### Stage one: four-letter answers
+
+Start with E and three other letters. DARE, DEAR and READ use the same four characters in different orders. VENT is another answer, using V, E, N and T. DUET uses D, U, E and T. TRUE is another familiar spelling; do not add a speculative arrangement merely because the letters fit.
+
+You do not remove a tile permanently after writing a word. Each new answer starts with the original nine tiles. Inside an individual answer, however, the available copies still matter. That distinction is essential in a target puzzle.
+
+### Stage two: five and six letters
+
+Once you have a short list, try extending it. DARE can suggest RATED or TREAD by adding T. VENT can become VENTED by using V, E, N, T, E and D, so it fits this rack with one T and two Es. This is a useful reminder to count the characters instead of trusting an impression. DENT and DENTURE share a spelling fragment, although the longer form uses additional available tiles.
+
+Work with a prefix such as RE or an ending such as ED, and see whether the leftover letters fit. If an ending requires a character you have already used, check for a second copy. You may have two Es available but not two Ds.
+
+### Stage three: look for a long arrangement
+
+For the nine-letter target, move the central E into different positions mentally. Try placing AD at the beginning and TURE at the end. Break ADVENTURE into AD + VEN + TURE: that uses two plus three plus four letters. Each letter is accounted for, including both Es.
+
+A familiar fragment can help you see a full answer. It is not a constraint that the publication gave you, so remove the fragment if it does not lead to a solution. The same approach works with other nine-character racks, such as the spelling NEWSPAPER.
+
+## A printable answer check for the sample grid
+
+The following candidates demonstrate how to test both the tile inventory and the required E. The exercise assumes a four-letter minimum and does not impose any extra restrictions on inflections.
+
+| Candidate | Length | Check |
+| VENT | 4 | Fits and contains E |
+| DARE | 4 | Fits and contains E |
+| DUET | 4 | Fits and contains E |
+| TREAD | 5 | Fits and contains E |
+| VENTED | 6 | Uses both available Es |
+| DENTURE | 7 | Fits and contains E |
+| ADVENTURE | 9 | Uses the full rack |
+| TURN | 4 | Fails the required E rule |
+| VENDED | 6 | Fails because it needs two Ds |
+| ADVENTURES | 10 | Too long and needs S |
+
+The incorrect examples are useful because they fail for different reasons. If you have an incorrect tally, decide whether the mistake came from the required letter, word length, tile counts or the publication’s own rules. That is more informative than simply crossing out an answer.
+
+## Try two new nine-letter challenges
+
+### Challenge A: P I N E A P P L E, required P
+
+Try to find at least five four-letter or longer words, then the full rack. PINEAPPLE is the nine-letter arrangement. PINE, PALE, PLEA, PIPE and PEEL are possible shorter candidates. PEEL uses both Es and one P. PILE fits as well. APPLE consumes two of the three available Ps. Each individual answer uses a fresh copy of the original rack, so an earlier PINE does not prevent you from finding APPLE later.
+
+For a contrast, PLANE fits and uses P, L, A, N and E, while PLANNED fails because it requires D and two Ns. A spelling such as LINE uses available tiles but fails the required P condition. Try keeping separate columns for the number of characters; it makes the tally easier to review.
+
+### Challenge B: B U T T E R F L Y, required T
+
+The full answer is BUTTERFLY. Start with TRUE, TUBE, BELT and LEFT. BUTTER uses both Ts. FLUTE uses one T. FLY is a possible tile arrangement but fails the four-letter minimum for this exercise. RULER cannot be made, because it needs a second R. The required T must appear at least once, not in a particular position.
+
+The letter Y gives you a different set of possibilities than the first two racks. Try words ending in Y or place Y in the middle, but remember that every answer must still contain T. When stuck, rearrange the outer tiles or switch to searching for a different length.
+
+## Keep a clean tally when several arrangements share letters
+
+In the ADVENTURE practice grid, DARE, DEAR and READ are different written answers even though they use the same four letters. Whether an anagram family contributes several entries depends on the puzzle rules. Give each accepted spelling its own line and avoid counting the identical word twice when you discover it by a different route. A separate length column makes it easier to find accidental duplicates and to see whether you have neglected a particular group. Do not count a rejected entry simply because it fits the tile supply.
+
+## Use the solver after your first attempt
+
+Enter exactly nine letters, select the center tile if needed, then choose a length. Nine-letter results are selected initially. For a shorter-word tally, change the length menu to four, five or another allowed length, or select the range of four to nine letters. Blanks are not supported in this particular nine-letter tool. Enter the actual tiles.
+
+The solver does not maintain your newspaper’s word count or remove all possible disallowed word classes. Review unfamiliar spellings and duplicate entries in your own tally. If you have no supplied rack and simply want to browse nine-character spellings, visit the <a href="/9-letter-words/">nine-letter list</a> instead.
+
+Set a personal goal, such as finding ten acceptable shorter words before revealing the full-rack solution. Compare your results by length, write down a technique that worked and return to a fresh grid another day. The target puzzle becomes much more manageable once you learn to separate the center-letter rule from the tile inventory.

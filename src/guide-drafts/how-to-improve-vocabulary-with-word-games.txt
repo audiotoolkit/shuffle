@@ -1,0 +1,72 @@
+Word games can be a convenient way to practice spelling and recall. A short exercise with a few familiar words is often more manageable than trying to memorize a long list of unfamiliar entries. You can use puzzles to notice letter patterns, recognize repeated characters and retrieve spellings from memory. WordNest focuses on spelling searches rather than dictionary definitions, so this guide concentrates on the activities that the site actually supports.
+
+If your broader goal is vocabulary development, understanding how a word is used still matters. A word search alone cannot teach meaning or appropriate usage. Read books, articles or trusted learning materials alongside the spelling activities when you want to develop that part of your vocabulary. Here, the objective is to make it easier to recognize, spell and recall the words you encounter.
+
+## Build a small practice routine around recall
+
+Start with six to eight words that you recognize. Write them down and read them once. Cover the list, then try to reconstruct each spelling from memory. Compare your answers with the original list. Mark the exact position where you made a mistake rather than simply counting the whole word as wrong.
+
+For example, if you wrote LETTR instead of LETTER, your mistake concerns a missing E, not a lack of familiarity with the whole word. If you wrote PUPY instead of PUPPY, focus on the repeated P. The next practice session can include a few related spellings with the same feature.
+
+A regular short exercise may be easier to fit into a routine than a long occasional session. The best length is the one that you can maintain while paying attention to the task. Avoid racing through hundreds of results without attempting to remember any of them.
+
+## Five activities for different spelling skills
+
+### Monday: letter inventory
+
+Choose a familiar six-letter word, such as GARDEN, and write its letters in a random order. Try to reconstruct the original spelling without looking at it. Then find other full arrangements, such as DANGER. The activity trains you to count letters and recognize new arrangements, while keeping the available inventory fixed.
+
+Use the <a href="/anagram-solver/">Anagram Solver</a> only after your first attempt. Compare the result with your own spelling. If you had trouble placing a letter, write that observation in a small notebook. Try a second rack with a repeated character on another day.
+
+### Tuesday: endings and families
+
+Pick an ending such as ING and collect familiar words containing that ending. Try SING, BRING, STING, PLAYING and READING. Group them by length, then cover the list and try to recall one word from each group. This activity helps you notice that a shared ending does not force all words to have the same length or grammatical structure.
+
+Use the <a href="/word-lists/">word lists</a> to browse different endings. Select an example only if it is appropriate for your practice. A general list can contain specialist or uncommon spellings that are not suitable for a beginner's exercise.
+
+### Wednesday: fill missing positions
+
+Prepare five incomplete spellings from your own reading list. For example, C?A?R, S?E?P, B?O?, P?P?Y and F?O?. Try completing them from memory. CHAIR, SHEEP, BOOK, PUPPY and FROG are possible answers. Some patterns allow other correct spellings, so record the intended word in advance if the activity is meant as a quiz.
+
+When you get stuck, enter the pattern into the <a href="/word-pattern-finder/">Pattern Finder</a>. Compare all plausible answers rather than selecting the first one. If the exercise has a sentence or other clue, use it to identify the intended word.
+
+### Thursday: repeated letters
+
+Make a short list of spellings with repeated characters: APPLE, SUMMER, LEVEL, EAGLE, LETTER and BOOK. Mark the repeated letters and whether they are adjacent. Then shuffle the list and try to write each spelling without seeing it. Review mistakes by comparing exact counts.
+
+The double-letter list helps you practice adjacent repeats, while the repeated-letter list includes separated copies as well. These are different spelling features. A word like LEVEL should not be placed in the double-letter group merely because two Ls and two Es occur.
+
+### Friday: make a timed word challenge
+
+Choose one rack, such as P L A N E T, and spend two minutes writing as many familiar words as you can. The original pool is available again for each new answer, but no individual word may use a letter more times than it appears. PLANT, PLANE, LATE, PET, PAN and PLANET are examples.
+
+Check your answers after the timer. Count the correct unique spellings, then try again with a new rack. Do not compare your tally with a large unfiltered machine list. Focus on your own recognizable examples and the mistakes you can learn from.
+
+## A printable progress record
+
+Use a simple record like the one below. Replace the example entries with your own observations. The figures are illustrative, not a claim about how quickly anyone will improve.
+
+| Day | Activity | Example record |
+| Monday | Rearrange six letters | Remembered GARDEN; missed DANGER |
+| Tuesday | Sort endings | Found three words ending in ING |
+| Wednesday | Complete patterns | Missed the second P in PUPPY |
+| Thursday | Check repeated letters | Correctly distinguished LEVEL and LETTER |
+| Friday | Two-minute challenge | Found seven valid unique spellings |
+
+At the end of the week, look for a recurring kind of mistake. If you repeatedly omit doubled letters, design the next practice session around that pattern. If you confuse letter order, use more anagram exercises. The record is there to help you choose a useful activity, not to award a vocabulary score.
+
+## Adapt the practice for a classroom or a group
+
+For a group activity, prepare a reviewed list rather than displaying an unfiltered random result. The <a href="/random-word-generator/">random word generator</a> can help create a starting collection. Select an appropriate length, enable Familiar words only if helpful and review the final sample before sharing it with children. The dataset is not a curated child-safe word list.
+
+Give each participant the same rack and the same rules. Explain whether all letters are required, whether shorter words count and how many copies of a character are available. After the exercise, invite participants to explain one technique that helped them find a spelling. This shifts attention from the size of a score to the reasoning behind it.
+
+## Review old words without seeing the answers
+
+Keep a second copy of the practice sheet with the answers covered. After a day or two, try the same spellings again from their incomplete forms. Check the completed word against the original rather than judging how familiar it looks. If you remember a word immediately, replace it with another example that has a similar spelling pattern. If you still miss a letter, keep it in the next session. This makes the activity responsive to your actual mistakes rather than to an arbitrary difficulty label.
+
+## Connect games with the words you encounter in real life
+
+Choose practice spellings from books, schoolwork or other reading. Add a few of them to your next word exercise. A game can help you remember their letters, but understanding and using them correctly requires context beyond a spelling list. If you encounter a word you do not recognize, investigate it through a reliable learning resource rather than treating a search result as a lesson in meaning.
+
+Return to old practice words occasionally. Try recalling them without looking at the previous answers. Change the task if it becomes too easy: use a longer spelling, add repeated letters or switch from rearranging a rack to completing a pattern. The goal is not to exhaust the website's dataset. It is to build a small, useful collection of spellings that you can recall and apply confidently.

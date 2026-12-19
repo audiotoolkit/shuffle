@@ -1,0 +1,70 @@
+The quickest way to get useful word-search results is not always to enter more letters. It is to enter each clue in the correct field. A letter that must be at the beginning of a word is different from a letter that may appear anywhere. A sequence of two adjacent letters is different from two required copies. This guide explains the filters in the <a href="/word-finder/">Word Finder</a> with specific inputs and examples so that you can build a search without accidentally ruling out the answer.
+
+## Which field should you choose?
+
+| What the puzzle tells you | Field | Example input |
+| You have a limited collection of tiles | Your letters | C A R T S |
+| The answer has five characters | Word length | 5 |
+| The first two characters are BR | Starts with | BR |
+| The final three characters are ING | Ends with | ING |
+| EA occurs together somewhere | Contains sequence | EA |
+| E occurs at least twice | Required letters | EE |
+| X and Z cannot occur | Exclude letters | XZ |
+| A is second and E is fourth in a five-cell word | Exact pattern | ?A?E? |
+| All supplied tiles must be used | Use all rack letters | Checked |
+
+The search treats these conditions as simultaneous requirements. It does not return words that satisfy just one of your filters. This means that a short, accurate set of clues is often better than a long set of uncertain guesses.
+
+## Rack and word length are different constraints
+
+Your letters describes a limited supply. Enter C A R T S and select four letters. A result such as CART uses four of the five tiles. RATS and STAR also fit. A spelling with two As does not fit the rack, even if it has four letters. Word length tells the tool how many positions a result must have, not which characters are allowed.
+
+Leave Your letters empty if your puzzle draws from the whole alphabet. You can still search by length, beginning, ending or exact pattern. Typing the known letters into the rack by mistake can make a crossword-style search too restrictive. For example, if you enter C and E as a two-tile rack while asking for five letters, the tool cannot find a five-letter result using only those two tiles. A pattern such as C???E represents the intended clue much more accurately.
+
+A question mark or underscore in the rack stands for one blank tile. Spaces between characters are ignored. A blank can supply a character that is otherwise missing, but it cannot supply several characters at once. Exact-rack mode requires the answer to consume the entire rack, including the blank positions.
+
+## Beginning, ending and sequence filters
+
+Starts with compares the first characters. Ends with compares the last characters. Contains sequence searches for an uninterrupted group anywhere in the spelling. Suppose you are looking for ST. STONE begins with ST, FIRST ends with ST, and PASTE contains ST in the middle. Each of those three spellings passes a Contains sequence search for ST, but only STONE passes Starts with ST.
+
+These filters can be combined. For a five-letter word beginning with S and ending with E, use those two fields with length five. Adding A as a required letter keeps spellings such as SHARE and SCALE while eliminating some other matches. If you know that A is in the third position, use an exact pattern of S?A?E. Do not type a guess into a filter merely because it looks plausible.
+
+## Required letters and exclusions use letter counts
+
+Required letters checks the presence of each copy you enter, without requiring the copies to be adjacent. An input of EE requires at least two Es. SHEEP and EAGLE both qualify. Contains sequence EE would allow SHEEP but reject EAGLE because its two Es are separated.
+
+Exclude letters has a different purpose. It rejects any spelling containing any character in the field. Entering XZ removes words containing X, words containing Z and words containing both. It does not remove only the sequence XZ. If you need to forbid an entire sequence while permitting its component letters independently, that specific negative-sequence feature is not available here.
+
+In a Wordle-style puzzle, an unmatched gray copy can occur even when another copy of that letter is colored. For that reason, a list of excluded letters does not fully represent repeated-letter feedback. Use the <a href="/wordle-solver/">Wordle Solver</a> to preserve every row of the puzzle.
+
+## Exact pattern: make each position explicit
+
+A pattern of B??K has four characters. BOOK and BACK both fit. BARK also fits. BRICK does not, because it has five letters. A question mark matches one position, not a variable-length gap. A pattern search without a rack allows repeated letters unless another rule forbids them.
+
+If you enter an exact pattern and also choose a length, those two numbers need to agree. A four-character pattern cannot produce a five-character answer. On fixed-length pages, the page's length remains in effect even if you arrive with a different length in a shared search URL.
+
+## Three searches to try yourself
+
+### Search A: five letters, ending in ATE
+
+Leave the rack blank, choose five letters and enter ATE in Ends with. Compare CRATE, SLATE and STATE. Add S to Exclude letters and the last two examples disappear. This tests how a spelling condition and an exclusion interact without introducing a tile supply.
+
+### Search B: exact anagram from six tiles
+
+Enter LISTEN and enable Use all rack letters. SILENT and ENLIST are examples of full matches. If you turn off exact-rack mode and select five letters, INLET can appear. You have changed only the required output length and the full-rack rule; the available letters remain unchanged.
+
+### Search C: two Es anywhere, but not together by necessity
+
+Set length five and Required letters EE. EAGLE, LEVEL and SHEEP are examples. Now clear Required letters and use Contains sequence EE. EAGLE and LEVEL fail while SHEEP remains. This is an easy test of whether you have chosen a count-based condition or an adjacency condition.
+
+## Diagnose a search with no results
+
+Read your inputs as a sentence: “Find a word of this length, from these tiles, beginning here, ending here and containing these required letters, without any excluded characters.” If two parts of the sentence contradict each other, no result is possible. A required E cannot be excluded. A pattern with B first cannot satisfy a starts-with A filter. A full-rack search with six tiles cannot return a five-letter answer.
+
+Reset the form when starting an unrelated puzzle. Add the most reliable clue first, search, then add one condition at a time. This reveals which filter caused the list to shrink or disappear. The dataset can also omit a valid spelling, so an empty result is not absolute proof that no English answer exists.
+
+## Sort and narrow the results after searching
+
+Longest first groups larger matches ahead of shorter ones. A to Z is useful for checking whether a particular spelling is present. Base score compares the letter values, excluding board bonuses. Familiar words first prioritizes the curated familiar examples and optional frequency data, if installed. The Familiar words only checkbox restricts the search further and can hide correct but unlisted examples.
+
+The result filter lets you scan the returned list without rebuilding the original search. Copy results copies the currently filtered set, while the individual copy buttons copy one spelling. On a dedicated word-list page, the original length and spelling conditions are preserved. Open the general finder if you need to change the defining condition of that page. Choosing the right filter before sorting is what makes a search precise.

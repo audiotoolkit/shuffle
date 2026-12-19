@@ -1,0 +1,70 @@
+Double letters can make a short word puzzle surprisingly difficult. Seeing two copies of a letter in a rack does not tell you whether they belong next to one another. A word such as BOOK contains adjacent Os; a word such as LEVEL contains two Ls and two Es, but neither pair is adjacent. This guide explains how to recognize those different patterns, search for them and avoid counting repeated letters incorrectly.
+
+## Two spelling features that are easy to confuse
+
+An adjacent double consists of two identical characters in consecutive positions. In APPLE the Ps occupy positions two and three. In LETTER the Ts occupy positions three and four. A repeated letter only needs to occur more than once, regardless of position. In EAGLE, the Es appear at the beginning and end. They are repeated but not doubled.
+
+Every word with an adjacent double also has a repeated letter. Not every word with a repeated letter has an adjacent double. A spelling can even have both kinds: LETTER has adjacent Ts and separated Es. The two word-list categories overlap intentionally because they answer different questions.
+
+Visit the <a href="/words-with-double-letters/">double-letter list</a> when you need at least one adjacent pair. Use the <a href="/words-with-repeated-letters/">repeated-letter list</a> when any duplicate qualifies. Neither page claims that a particular letter pair makes a specific sound or belongs to a particular grammatical ending. They match the actual written characters.
+
+## Identify the pair and its location
+
+| Spelling | Adjacent pair | Other repeated letters |
+| BOOK | OO | None |
+| BELL | LL | None |
+| APPLE | PP | None |
+| LETTER | TT | E |
+| COFFEE | FF, EE | None |
+| SUMMER | MM | None |
+| LEVEL | None | L, E |
+| EAGLE | None | E |
+| SUCCESS | CC, SS | S also occurs at the beginning |
+
+The position matters for a pattern puzzle. If you know that two Es occupy positions three and four of a five-letter word, enter ??EE?. SHEEP and GREEN both fit. A word that contains EE at positions two and three would fail even though it has the right pair. If you know only that EE appears somewhere, use Contains sequence instead of an exact pattern.
+
+For longer words, identify every adjacent pair rather than stopping after the first. COFFEE contains FF and EE. A practice exercise that asks for “a word with two double letters” has a different requirement from an exercise that asks for one repeated letter.
+
+## Why adjacent pairs help when unscrambling
+
+Imagine a rack of E, T, L, E, T and R. You see two Es and two Ts. Try grouping TT, then place the other tiles around it. LETTER is one full-rack arrangement. If the initial grouping does not produce a candidate, try separating the letters. A repeated pair in the rack need not become adjacent in the answer.
+
+Now consider the letters A, E, G, L and E. They can form EAGLE. Grouping EE would make it harder to see this particular spelling, because the two Es are separated. The useful strategy is to test adjacency as a possibility rather than assuming it is a rule of the puzzle.
+
+In the <a href="/word-unscrambler/">unscrambler</a>, enter both copies when both are available. If you enter just one E, a result requiring two Es cannot be made unless another tile is a wildcard. This reflects the supply of characters, not a spelling preference.
+
+## Practice with pair-based searches
+
+### Find a particular double
+
+Open the general finder and enter OO in Contains sequence. Select four letters to look for spellings such as BOOK, COOL and FOOD. If you change the pair to LL, the result group changes to words such as BELL, TALL and WELL. The repeated letters may occur in different positions even when the output length stays fixed.
+
+### Compare separated copies
+
+Choose five letters and enter LL in Required letters, leaving Contains sequence empty. LEVEL has two separated Ls and SMALL has adjacent Ls, so both meet the count condition. Now use Contains sequence LL instead. SMALL remains and LEVEL disappears. The comparison makes the difference between letter counts and adjacency visible.
+
+### Fix the position of a double
+
+A clue indicates a six-letter word with two Ts in the middle. Enter ??TT?? in Exact pattern. LETTER and BETTER fit because the two Ts are at positions three and four. A spelling with TT at the beginning or end would not fit. Change the position of the question marks to describe a different clue, not to change the letter inventory.
+
+### Check a word that has more than two copies
+
+SUCCESS contains three Ss and two Cs. The final two Ss are adjacent, while the first S is separated from them. A test for repeated S should count all three copies; a test for an adjacent pair needs only the consecutive SS. Do not treat three copies as three separate doubled pairs. The exact spelling tells you how many adjacent positions are involved.
+
+## Repeated letters in feedback puzzles
+
+Color-based puzzles can reveal an extra copy of a letter or show that an attempted copy has no match. Suppose the hidden practice answer is EAGLE and the guess is EERIE. The guess contains three Es, but EAGLE contains only two. The first and last Es are green, while the E in position two is gray because both available copies have already been matched.
+
+If you exclude E entirely after seeing the gray tile, you discard BELLY even though it is consistent with the full feedback. Count the colored copies of the letter before interpreting gray. The <a href="/wordle-solver/">Wordle Solver</a> performs this exact comparison for each recorded row. A simple sequence search cannot replace that feedback logic.
+
+## A pair can occur more than once in a long word
+
+Consider BOOKKEEPER. The spelling has OO, KK and EE as consecutive pairs, with another E later in the word. A search for OO alone finds it, but that does not mean the other repeated groups are irrelevant. When checking an exercise about multiple pairs, scan the entire spelling from left to right and mark every neighboring match. A longer sequence of identical characters can share a middle character between neighboring pairs, so the exact interpretation of a request for two separate pairs matters. The WordNest double-letter list only asks whether at least one adjacent repeat exists; it does not count distinct pairs as a separate filter. If your challenge specifies exactly two different doubled letters, inspect the candidate manually. This is an example of a more specific rule than the available search category.
+
+## Build your own spelling review cards
+
+Write one spelling on each card and leave out its repeated character or pair. For instance, write BO_K with one missing O, LET_ER with one missing T, and EAGL_ to leave out the final E. Ask a partner to complete the spelling or give yourself a short recall exercise.
+
+After filling in the missing letters, underline every duplicate in the completed word. Separate the cards into adjacent doubles, separated repeats and spellings that have both. Use your own reading and school vocabulary as the source so that you practice words you actually encounter. A broad word list can provide additional examples, but review rare or unfamiliar entries before choosing them for a lesson.
+
+English spelling does not have a simple rule that predicts every double letter from pronunciation. Pay attention to how an individual word is written rather than assuming that every sound has a fixed number of letters. The most practical puzzle habit is to verify the written positions and the number of available copies. Once those two checks become familiar, you can work through both repeated-letter clues and ordinary scrambled racks with fewer avoidable mistakes.

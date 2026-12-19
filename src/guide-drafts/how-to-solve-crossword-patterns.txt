@@ -1,0 +1,63 @@
+A crossword answer needs to satisfy two things at once: the clue and the letters already in the grid. When an answer refuses to come to mind, the crossing letters can reduce the problem to a small number of spelling possibilities. You do not need to guess every word that matches the clue. Instead, turn the grid into a pattern, find matching spellings and then decide which one fits the clue.
+
+## Step one: measure the entry correctly
+
+Count every cell in the answer before typing a search. A row with five empty squares requires a five-position spelling. If the second and fifth cells contain A and E, the pattern is ?A??E. Each question mark represents one unknown letter. The pattern has five positions, not two known letters plus an arbitrary number of missing characters.
+
+Some crosswords include multiword phrases, abbreviations or rebus cells. The published instructions may use an enumeration such as (3, 4) to indicate a three-letter word followed by a four-letter word. A single-word spelling search is not a complete phrase solver. Respect those special instructions instead of assuming that every entry is one continuous ordinary word.
+
+## Step two: choose reliable crossing letters
+
+A crossing character comes from an answer that runs in another direction. If you are confident about that other answer, use the letter as a fixed position. If the crossing answer is a tentative guess, leave its shared cell unknown for now. Searching with a wrong fixed letter can remove the correct answer entirely.
+
+Consider a clue for an animal with five spaces and the pattern T?G?R. TIGER fits both the spelling and the clue. If you mistakenly entered T?D?R because of an uncertain crossing, the intended answer would disappear. An empty result is a reason to recheck the grid, not proof that the clue is impossible.
+
+The <a href="/crossword-solver/">Crossword Pattern Solver</a> searches the known letters in their exact positions. It does not interpret clue text. Enter the pattern rather than a sentence from the puzzle. For a four-letter entry with A second and E fourth, ?A?E may return CAKE, GAME, LATE and other candidates. The clue still decides which is suitable.
+
+## A small original practice grid
+
+Try this group of independent entries as if their crossings had already been filled. They do not form a complete interconnected crossword; each is a miniature clue exercise.
+
+| Clue | Cells | Known pattern | Candidate |
+| Frozen water | 3 | ?C? | ICE |
+| A farm animal that gives wool | 5 | S?E?? | SHEEP |
+| A piece of furniture for sitting | 5 | C?A?R | CHAIR |
+| Not early | 4 | L??E | LATE |
+| A small boat with paddles | 5 | ?A?O? | CANOE |
+| An object used to tell time | 5 | C?O?? | CLOCK |
+| More than one bird | 5 | B?R?? | BIRDS |
+| A young dog | 5 | P?P?Y | PUPPY |
+
+Why not solve everything from the patterns alone? A pattern of L??E might match LIVE, LOVE, LATE or other spellings, depending on the list. The clue “Not early” selects LATE. C?A?R may yield more than one candidate, but CHAIR fits the everyday clue. Use the pattern to narrow spelling, then use your knowledge of the clue to choose.
+
+Notice that PUPPY repeats P and SHEEP repeats E. There is no reason to exclude repeated letters just because a crossing pattern contains one copy. A crossword does not normally impose a tile inventory. The exact positions are the constraint.
+
+## Step three: inspect the grammar of the clue
+
+Clues can indicate the part of speech, tense or number of the answer. A plural clue may suggest a plural answer; a past-tense clue may require a past-tense verb. These hints are useful, but they are not absolute without considering the clue’s wordplay. Do not add an S or ED mechanically.
+
+Suppose a clue reads “Walked quickly” and the grid pattern is R??. RAN fits the past-tense reading and the length. RUN has the right number of cells and a similar meaning but the wrong tense in an ordinary reading. A pattern alone may return both. The clue helps distinguish them.
+
+A cryptic crossword adds another layer. Its clue may contain a definition and instructions for rearranging, deleting or combining letters. A pattern solver can check the resulting spelling, but it does not explain cryptic wordplay. If you identify an anagram instruction, use the <a href="/anagram-solver/">Anagram Solver</a> on the actual set of letters indicated by the clue, then compare the result with the definition and crossing positions.
+
+## Step four: use an ending or beginning without overcommitting
+
+If you know only the last two letters of a five-cell entry, enter them in Ends with or write a pattern such as ???ER. A possible ending does not prove a suffix is grammatically present. Some words simply happen to end with the same two letters. The exact pattern search is useful because it makes no assumption about meaning or grammar.
+
+If you know that a group of characters occurs together somewhere but have not located it, use Contains sequence in the general finder. For two separate letters that might be apart, use Required letters. Once crossing answers establish their positions, the exact pattern becomes more informative.
+
+## When the result list is still too large
+
+Do not immediately select the first familiar word. Move to another crossing clue and try to obtain one more confirmed letter. Even a single new position can remove many candidates. If the crossing cannot be solved, return to the original clue and check for a secondary meaning, a different tense or a possible phrase.
+
+Try making a temporary shortlist of two or three candidates that genuinely fit both the clue and the current pattern. Write them lightly if you are working on paper. If one conflicts with a reliable crossing later, remove it rather than forcing the crossing to agree.
+
+## A second crossing can settle a close choice
+
+Imagine a four-cell clue that reads “a path to a place” with the pattern R??D. ROAD is a strong candidate. Now suppose the second cell is confirmed as E by a crossing you trust. READ and REED could fit the letter pattern RE?D, but neither fits that ordinary clue. Instead of forcing an answer, examine the crossing with E and the interpretation of the clue. A different reading, an incorrect crossing or an unusual puzzle convention may be involved. Make a note of the conflict before changing any cells. When you are solving on paper, it helps to mark tentative guesses differently from confirmed answers, so that you can revisit a weak crossing without losing the rest of the grid. The search tool is useful precisely because it can show what each alternative letter would allow.
+
+## Recover from an empty search
+
+Start by recounting the cells and question marks. Check the first and last characters against the grid, then remove any filter that came from an uncertain crossing. If a pattern of C?O?? gives no expected answer, make sure you have not also selected a different word length or typed an unnecessary rack. A rack limits possible characters; a standard crossword generally does not require one.
+
+Finally, remember that WordNest uses a general English spelling list. The intended crossword answer may be a proper name, abbreviation, phrase or rare term absent from that list. The solver is a way to find plausible single-word spellings, not an authority on every published clue. Keep the clue and the crossing grid as your final check. With a little practice, the habit of recording known positions accurately will help even when you solve without a tool.

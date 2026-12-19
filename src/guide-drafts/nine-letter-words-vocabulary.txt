@@ -1,0 +1,77 @@
+Long words can be easier to recognize when you stop looking at them as nine unrelated characters. Many familiar nine-letter spellings contain smaller letter groups, repeated patterns or recognizable beginnings and endings. This guide is a spelling and puzzle practice collection. It does not list dictionary definitions; instead, it shows how to check nine positions, rearrange a full rack and work with common spelling fragments.
+
+## Twenty familiar nine-letter spellings to practice
+
+| Word | One way to divide the spelling | Repeated letters |
+| ADVENTURE | AD / VEN / TURE | E |
+| EDUCATION | EDU / CA / TION | None |
+| SUNFLOWER | SUN / FLOW / ER | None |
+| PINEAPPLE | PINE / APPLE | P, E |
+| BUTTERFLY | BUTTER / FLY | T |
+| BLUEBERRY | BLUE / BERRY | B, E, R |
+| CHOCOLATE | CHO / CO / LATE | C, O |
+| TELEPHONE | TELE / PHONE | E |
+| BREAKFAST | BREAK / FAST | A |
+| LANDSCAPE | LAND / SCAPE | A |
+| NEWSPAPER | NEWS / PAPER | E, P |
+| MOONLIGHT | MOON / LIGHT | O |
+| WATERFALL | WATER / FALL | A, L |
+| AFTERNOON | AFTER / NOON | N, O |
+| ASTRONAUT | ASTRO / NAUT | A, T |
+| CLOCKWORK | CLOCK / WORK | C, K, O |
+| DISCOVERY | DIS / COV / ERY | None |
+| SIGNATURE | SIG / NA / TURE | None |
+| VEGETABLE | VEGE / TABLE | E |
+| BEAUTIFUL | BEAU / TI / FUL | U |
+
+Each example has exactly nine characters. The divisions in the middle column are visual spelling chunks for recall. They are not claims about syllables, word origins or the grammatical structure of every word. You can divide the same spelling in another useful way as long as you preserve the original characters.
+
+Repeated-letter notes help you check a rack quickly. For example, PINEAPPLE has three Ps and two Es. A nine-character rack with only two Ps cannot make it, even if all of the distinct letters are present. A word can have nine distinct characters, as EDUCATION does, or several repeated ones, as BLUEBERRY does.
+
+## Build a nine-position worksheet
+
+Draw nine cells on a sheet. Choose one spelling from the table, write it in the cells and number each character. Try covering the middle three cells and reconstructing them from the visible beginning and ending. Then change which cells are covered. This trains you to notice a spelling as a sequence of fixed positions rather than only as a familiar word shape.
+
+For NEWSPAPER, you might cover positions five through seven and keep NEWS and ER visible. The pattern becomes NEWS???ER. For BUTTERFLY, you might reveal B, T, E and Y and enter B?T?E???Y. Each question mark stands for one missing character. You can compare other matching spellings in the <a href="/word-pattern-finder/">Pattern Finder</a> if you do not remember the intended example.
+
+A fixed-length pattern may have more than one answer. When the activity is a recall exercise, choose your intended spelling beforehand and record it privately. When the activity is a puzzle, use the additional clue to decide between candidates. A general pattern search does not establish which word a teacher or publisher intended.
+
+## Look for shared spelling endings
+
+The final four characters TION occur in EDUCATION. Other nine-character examples include ATTENTION and INVENTION. They are useful to compare because the shared ending occupies the final four positions, while the first five characters differ. Write the common ending once and practice reconstructing the preceding five letters.
+
+The ending TURE appears in ADVENTURE and SIGNATURE. Both use nine characters, but the earlier spelling chunks are different. Try reading ADVEN and SIGNA separately before joining them with TURE. A familiar ending can reduce the amount of information you need to hold in mind during a scrambled-word exercise.
+
+A search by ending matches letters, not necessarily a common grammatical suffix. You can use the <a href="/9-letter-words/">nine-letter word list</a> and its filters to discover additional patterns. Choose a small group of recognizable examples rather than trying to memorize every entry in the general dataset.
+
+## A full-rack challenge with repeated letters
+
+Start with the letters B, E, R, R, Y, B, L, U and E. Count the copies: two Bs, two Es, two Rs and one each of Y, L and U. The full-rack answer BLUEBERRY consumes all nine. If you accidentally wrote a third E or omitted the second R, the result would no longer fit the supplied letters.
+
+Now form smaller words from the same rack. BLUE, BERRY and RULE are possible shorter spellings. RUBY is another. Each answer is checked against the original available supply, so using an R in RULE does not stop you from using it in the next candidate. If your exercise requires a central B, RULE fails even though its letter counts fit. BLUE, BERRY and RUBY still qualify. This illustrates the difference between a length constraint, an inventory constraint and a required-letter constraint.
+
+The <a href="/9-letter-word-solver/">nine-letter solver</a> can compare exact nine-character results with shorter matches. Enter the nine tiles, select a required character when necessary and choose the output length. If you only need a word with nine letters and have not been given a rack, use the length list instead.
+
+## Three further spelling drills
+
+### Drill A: separate the duplicates
+
+Take WATERFALL. Write its available characters in alphabetical order: A A E F L L R T W. Find the two repeated characters, A and L, and identify where they appear in the finished spelling. The Ls are adjacent at the end. The As are separated. Compare the counts with the completed word before moving to the next drill.
+
+### Drill B: move between endings and openings
+
+Take the nine letters A T T E N T I O N. First notice TION, then rearrange the remaining characters to recover ATTEN. Combine the two groups into ATTENTION. The rack contains three Ts and two Ns. Check that the spelling still accounts for all copies. If you group every T together, it becomes harder to see the familiar arrangement.
+
+### Drill C: recognize a long compound-like spelling
+
+Mix the characters in CLOCKWORK. Try setting CLOCK aside and examine the remaining W, O, R and K. The second fragment makes WORK. This strategy works because you have kept the two Ks, two Cs and two Os available. It would be impossible to construct the full spelling from just one of each of those letters.
+
+## Make a comparison set from one opening
+
+Choose the first four letters LAND. LANDSCAPE is a nine-letter example, while LANDMARK is eight letters and LANDOWNER is nine. A shared opening does not guarantee the same length. Write the spellings in separate rows of numbered cells and check the remaining positions. LANDSCAPE has five characters after LAND, and LANDOWNER also has five. LANDMARK has only four. This is a quick way to distinguish a general prefix search from a fixed-length prefix search. If a worksheet asks for nine characters, a familiar eight-letter word is still the wrong length. Try another opening, such as NEWS, and compare NEWSPAPER with shorter words you know. The point is to become accurate at counting characters even when a long word feels immediately recognizable.
+
+## Review a small collection rather than an entire list
+
+Choose five words from the table for a practice session. Write each from memory, check the repeated letters, and make one exact-position puzzle from each. Return to the same spellings another day without looking at the completed list. If you consistently miss a particular character, focus the next exercise on that letter group.
+
+For variety, replace two of the words with new examples from the nine-letter list. The general dataset contains rare and specialist spellings, so use familiar examples for beginner exercises. A correct spelling search is only one part of vocabulary learning; reading and real usage provide the context that a letter tool cannot. Practicing a few recognizable words carefully is more useful than browsing hundreds of results without remembering them.
